@@ -31,6 +31,10 @@ discord.gg
 discord-attachments-uploads-prd.storage.googleapis.com
 reddit.com
 
+# X
+
+x.com
+
 # For Muse Code and Muse Spark
 
 dev.meta.ai
