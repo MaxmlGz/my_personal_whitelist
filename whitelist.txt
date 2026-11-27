@@ -57,3 +57,18 @@ data.grammarly.com
 gnar.grammarly.com
 tag.grammarly.io
 sentry-tunnel.grammarly.io
+
+# baidu
+login.bce.baidu.com
+qianfan.baidubce.com
+api.baiduqianfan.ai
+aip.baidubce.com
+console.bce.baidu.com
+cloud.baidu.com
+ernie.baidu.com
+wenxin.baidu.com
+yiyan.baidu.com
+passport.baidu.com
+bdstatic.com
+bdimg.com
+bcebos.com
