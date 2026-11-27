@@ -72,3 +72,10 @@ passport.baidu.com
 bdstatic.com
 bdimg.com
 bcebos.com
+ssou.baidu.com
+bdass.baidu.com
+hm.baidu.com
+hmma.baidu.com
+pos.baidu.com
+cdn.bcebos.com
+bkimg.cdn.bcebos.com
